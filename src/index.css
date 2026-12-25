@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import "tailwindcss";
+@import "@heroui/styles";
+
+
+@theme{
+  --font-main: "Cairo", sans-serif;
+}
+@utility row {
+  @apply grid grid-cols-12;
+}
+
+.my-picker {
+  --epr-bg-color: #f7f5ff;
+  --epr-highlight-color: #c6b9f8;
+  --epr-hover-bg-color: #e8e3fd;
+  --epr-focus-bg-color: #dad1ff;
+  --epr-text-color: #7e6fb8;
+  --epr-category-icon-active-color: #7e6fb8;
+  --epr-category-icon-inactive-color: #7e6fb8;
+}
+
